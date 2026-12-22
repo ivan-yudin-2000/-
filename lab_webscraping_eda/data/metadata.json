@@ -1,0 +1,8 @@
+{
+  "source": "https://en.wikipedia.org/wiki/List_of_rivers_by_length",
+  "robots_txt": "https://en.wikipedia.org/robots.txt — /wiki/ разрешён для User-agent: *; Crawl-delay: 5 указан только для отдельных ботов",
+  "collected_at": "2026-12-22T22:02:21",
+  "user_agent": "StudentLab-WebScraping/1.0 (educational project; python-requests)",
+  "rows": 227,
+  "file": "rivers_raw.csv"
+}

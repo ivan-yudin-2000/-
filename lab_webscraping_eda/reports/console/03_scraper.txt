@@ -1,0 +1,4 @@
+2026-12-22 22:02:21,552 INFO robots.txt: доступ к https://en.wikipedia.org/wiki/List_of_rivers_by_length разрешён
+2026-12-22 22:02:23,473 INFO Цвета континентов: {'#ccccff': 'Africa', '#ffffaa': 'Asia', '#ccff66': 'Australia', '#ffc0cb': 'Europe', '#ccffff': 'North America', '#ffd39b': 'South America'}
+2026-12-22 22:02:23,500 INFO Заголовки: ['rank', 'river', 'length (km)', 'length (miles)', 'drainage area (km 2)', 'average discharge (m 3 /s)', 'outflow', 'countries in the drainage basin']
+2026-12-22 22:02:23,618 INFO Сохранено 227 записей в C:\Users\Admin\Desktop\lab_webscraping_eda\data\rivers_raw.csv

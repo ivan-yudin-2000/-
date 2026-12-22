@@ -1,0 +1,246 @@
+{
+  "na": {
+    "missing": {
+      "length_km_alt": 221,
+      "discharge_m3s": 30,
+      "specific_runoff_ls_km2": 30
+    },
+    "share": {
+      "length_km_alt": 0.974,
+      "discharge_m3s": 0.132,
+      "specific_runoff_ls_km2": 0.132
+    }
+  },
+  "bad_ratio": [
+    {
+      "river": "Tapajós - Teles Pires",
+      "length_km": 2210,
+      "length_mi": 1290
+    },
+    {
+      "river": "Chenab",
+      "length_km": 974,
+      "length_mi": 675
+    },
+    {
+      "river": "Ili (Yili)",
+      "length_km": 1439,
+      "length_mi": 870
+    },
+    {
+      "river": "Kızıl River",
+      "length_km": 1355,
+      "length_mi": 734
+    },
+    {
+      "river": "Paraíba do Sul",
+      "length_km": 1137,
+      "length_mi": 696
+    }
+  ],
+  "describe": {
+    "length_km": {
+      "count": 227.0,
+      "mean": 1851.29,
+      "std": 1102.15,
+      "min": 974.0,
+      "25%": 1150.0,
+      "50%": 1400.0,
+      "75%": 2170.5,
+      "max": 6650.0,
+      "skew": 2.24
+    },
+    "drainage_area_km2": {
+      "count": 227.0,
+      "mean": 445665.68,
+      "std": 735635.39,
+      "min": 46830.0,
+      "25%": 119361.5,
+      "50%": 210000.0,
+      "75%": 422629.5,
+      "max": 7000000.0,
+      "skew": 4.81
+    },
+    "discharge_m3s": {
+      "count": 197.0,
+      "mean": 5668.3,
+      "std": 17538.86,
+      "min": 7.0,
+      "25%": 575.0,
+      "50%": 1937.0,
+      "75%": 5136.0,
+      "max": 230000.0,
+      "skew": 10.95
+    },
+    "specific_runoff_ls_km2": {
+      "count": 197.0,
+      "mean": 13.32,
+      "std": 16.43,
+      "min": 0.05,
+      "25%": 3.08,
+      "50%": 7.35,
+      "75%": 16.19,
+      "max": 85.75,
+      "skew": 2.16
+    },
+    "n_countries": {
+      "count": 227.0,
+      "mean": 2.01,
+      "std": 1.81,
+      "min": 1.0,
+      "25%": 1.0,
+      "50%": 1.0,
+      "75%": 2.0,
+      "max": 16.0,
+      "skew": 3.84
+    },
+    "system_parts": {
+      "count": 227.0,
+      "mean": 1.45,
+      "std": 1.04,
+      "min": 1.0,
+      "25%": 1.0,
+      "50%": 1.0,
+      "75%": 1.0,
+      "max": 7.0,
+      "skew": 3.01
+    }
+  },
+  "outliers": {
+    "length_km": {
+      "Q1": 1150.0,
+      "Q3": 2170.5,
+      "upper_fence": 3701.25,
+      "iqr_outliers": 15,
+      "z_outliers": 7,
+      "iqr_outliers_log10": 4
+    },
+    "drainage_area_km2": {
+      "Q1": 119361.5,
+      "Q3": 422629.5,
+      "upper_fence": 877531.5,
+      "iqr_outliers": 28,
+      "z_outliers": 6,
+      "iqr_outliers_log10": 6
+    },
+    "discharge_m3s": {
+      "Q1": 575.0,
+      "Q3": 5136.0,
+      "upper_fence": 11977.5,
+      "iqr_outliers": 21,
+      "z_outliers": 1,
+      "iqr_outliers_log10": 5
+    },
+    "specific_runoff_ls_km2": {
+      "Q1": 3.08,
+      "Q3": 16.19,
+      "upper_fence": 35.855000000000004,
+      "iqr_outliers": 19,
+      "z_outliers": 8,
+      "iqr_outliers_log10": 5
+    }
+  },
+  "q2": {
+    "pearson": 0.8317913525436199,
+    "spearman": 0.7767021070110909,
+    "p": 0.0,
+    "log_pearson": 0.8459126924483485,
+    "slope": 1.8315574022543284,
+    "coef": 0.3170569024499898
+  },
+  "continents": {
+    "Asia": {
+      "rivers": 79,
+      "length_median": 1465.0,
+      "length_max": 6300,
+      "area_median": 219000.0,
+      "discharge_median": 1978.5,
+      "runoff_median": 7.32,
+      "countries_mean": 1.7,
+      "tributary_share": 0.51
+    },
+    "South America": {
+      "rivers": 40,
+      "length_median": 1574.5,
+      "length_max": 6400,
+      "area_median": 233429.0,
+      "discharge_median": 6236.5,
+      "runoff_median": 30.15,
+      "countries_mean": 1.9,
+      "tributary_share": 0.75
+    },
+    "North America": {
+      "rivers": 39,
+      "length_median": 1270.0,
+      "length_max": 6275,
+      "area_median": 146300.0,
+      "discharge_median": 970.5,
+      "runoff_median": 4.85,
+      "countries_mean": 1.31,
+      "tributary_share": 0.54
+    },
+    "Africa": {
+      "rivers": 38,
+      "length_median": 1348.0,
+      "length_max": 6650,
+      "area_median": 224428.0,
+      "discharge_median": 1210.0,
+      "runoff_median": 3.67,
+      "countries_mean": 3.24,
+      "tributary_share": 0.53
+    },
+    "Europe": {
+      "rivers": 24,
+      "length_median": 1301.0,
+      "length_max": 3645,
+      "area_median": 166634.0,
+      "discharge_median": 912.5,
+      "runoff_median": 5.8,
+      "countries_mean": 2.75,
+      "tributary_share": 0.33
+    },
+    "Australia": {
+      "rivers": 7,
+      "length_median": 1420.0,
+      "length_max": 3672,
+      "area_median": 260000.0,
+      "discharge_median": 90.0,
+      "runoff_median": 0.65,
+      "countries_mean": 1.0,
+      "tributary_share": 0.43
+    }
+  },
+  "h1": {
+    "medians": {
+      "inland": {
+        "length_km": 1439.0,
+        "drainage_area_km2": 287500.0,
+        "discharge_m3s": 480.0,
+        "specific_runoff_ls_km2": 2.2
+      },
+      "river": {
+        "length_km": 1319.5,
+        "drainage_area_km2": 157845.0,
+        "discharge_m3s": 1748.0,
+        "specific_runoff_ls_km2": 8.07
+      },
+      "sea_ocean": {
+        "length_km": 1609.5,
+        "drainage_area_km2": 321100.0,
+        "discharge_m3s": 3250.0,
+        "specific_runoff_ls_km2": 7.53
+      }
+    },
+    "p_len": 0.001,
+    "p_area": 0.0,
+    "p_q": 0.0111,
+    "p_runoff": 0.6604
+  },
+  "h2": {
+    "wet": 9.73,
+    "dry": 2.2,
+    "n_wet": 102,
+    "n_dry": 33,
+    "p": 0.0163
+  }
+}

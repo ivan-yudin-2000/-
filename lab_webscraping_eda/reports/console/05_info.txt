@@ -1,0 +1,25 @@
+(227, 17)
+<class 'pandas.DataFrame'>
+RangeIndex: 227 entries, 0 to 226
+Data columns (total 17 columns):
+ #   Column                  Non-Null Count  Dtype  
+---  ------                  --------------  -----  
+ 0   rank                    227 non-null    int64  
+ 1   river                   227 non-null    str    
+ 2   main_name               227 non-null    str    
+ 3   continent               227 non-null    str    
+ 4   length_km               227 non-null    int64  
+ 5   length_km_alt           6 non-null      float64
+ 6   length_mi               227 non-null    int64  
+ 7   drainage_area_km2       227 non-null    int64  
+ 8   discharge_m3s           197 non-null    float64
+ 9   specific_runoff_ls_km2  197 non-null    float64
+ 10  outflow                 227 non-null    str    
+ 11  outflow_type            227 non-null    str    
+ 12  countries               227 non-null    str    
+ 13  n_countries             227 non-null    int64  
+ 14  main_country            227 non-null    str    
+ 15  system_parts            227 non-null    int64  
+ 16  km_per_mile             227 non-null    float64
+dtypes: float64(4), int64(6), str(7)
+memory usage: 30.3 KB

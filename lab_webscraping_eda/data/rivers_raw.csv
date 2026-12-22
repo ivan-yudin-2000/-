@@ -1,0 +1,228 @@
+rank,river,length_km,length_km_alt,length_mi,drainage_area_km2,discharge_m3s,outflow,countries,continent
+1.0,Nile – White Nile – Kagera – Nyabarongo – Mwogo – Rukarara,6650.0,7088.0,4130.0,3254555.0,2490.0,Mediterranean,"Ethiopia, Eritrea, Sudan, Uganda, Tanzania, Kenya, Rwanda, Burundi, Egypt, Democratic Republic of the Congo, South Sudan",Africa
+2.0,Amazon – Ucayali – Tambo – Ene – Mantaro,6400.0,6575.0,3976.0,7000000.0,230000.0,Atlantic Ocean,"Brazil, Peru, Colombia",South America
+3.0,Yangtze – Jinsha – Tongtian – Dangqu (Chang Jiang),6300.0,6418.0,3917.0,1970000.0,31900.0,East China Sea,China,Asia
+4.0,Mississippi – Missouri – Jefferson – Beaverhead – Red Rock – Hell Roaring,6275.0,,3902.0,3248000.0,21300.0,Gulf of Mexico,"United States (98.5%), Canada (1.5%)",North America
+5.0,Yenisey – Angara – Selenga – Ider,5539.0,,3445.0,2580000.0,20200.0,Kara Sea,"Russia (97%), Mongolia (2.9%)",Asia
+6.0,Yellow River (Huang He),5464.0,,3395.0,752546.0,2571.0,Bohai Sea,China,Asia
+7.0,Ob – Irtysh,5410.0,,3364.0,2990000.0,13100.0,Gulf of Ob,"Russia, Kazakhstan, China, Mongolia",Asia
+8.0,Río de la Plata – Paraná – Rio Grande,4880.0,,3030.0,3182064.0,27225.0,Río de la Plata,"Brazil (46.7%), Argentina (27.7%), Paraguay (13.5%), Bolivia (8.3%), Uruguay (3.8%)",South America
+9.0,Congo – Lualaba - Luvua - Luapula - Chambeshi (Zaïre),4700.0,,2922.0,3680000.0,41400.0,Atlantic Ocean,"Democratic Republic of the Congo, Central African Republic, Angola, Republic of the Congo, Tanzania, Cameroon, Zambia, Burundi, Rwanda",Africa
+10.0,Amur – Argun (Heilong Jiang),4444.0,,2763.0,1855000.0,12360.0,Sea of Okhotsk,"Russia, China, Mongolia",Asia
+11.0,Lena,4400.0,,2736.0,2490000.0,18300.0,Laptev Sea,Russia,Asia
+12.0,Mekong (Lancang Jiang),4350.0,,2705.0,810000.0,16010.0,South China Sea,"China, Myanmar, Laos, Thailand, Cambodia, Vietnam",Asia
+13.0,Mackenzie – Slave – Peace – Finlay,4241.0,,2637.0,1805200.0,9800.0,Beaufort Sea,Canada,North America
+14.0,Niger,4200.0,,2611.0,2117700.0,8570.0,Gulf of Guinea,"Nigeria (26.6%), Mali (25.6%), Niger (23.6%), Algeria (7.6%), Guinea (4.5%), Cameroon (4.2%), Burkina Faso (3.9%), Côte d'Ivoire, Benin, Chad",Africa
+15.0,Brahmaputra – Yarlung Tsangpo,3969.0,,2466.0,712035.0,27000.0,Ganges,"India (58.0%), China (28.8%), Bangladesh (6.6%), Disputed India/China (4.2%), Bhutan (2.4%)",Asia
+16.0,Murray – Darling – Culgoa – Balonne – Condamine,3672.0,,2282.0,1061000.0,767.0,Southern Ocean,Australia,Australia
+17.0,Tocantins – Araguaia,3650.0,,2270.0,950000.0,17600.0,"Atlantic Ocean (Marajó Bay), Amazon Delta",Brazil,South America
+18.0,Volga,3645.0,,2266.0,1380000.0,8380.0,Caspian Sea,Russia,Europe
+19.0,Shatt al-Arab – Euphrates – Murat,3596.0,,2236.0,938173.0,3350.0,Persian Gulf,"Iraq, Turkey, Syria, Iran",Asia
+20.0,Madeira – Mamoré – Grande – Caine – Rocha,3380.0,,2100.0,1485200.0,31200.0,Amazon,"Brazil, Bolivia, Peru",South America
+21.0,Purús,3211.0,,1995.0,376600.0,11207.0,Amazon,"Brazil, Peru",South America
+22.0,Yukon,3185.0,,1980.0,854700.0,7000.0,Bering Sea,"United States (59.8%), Canada (40.2%)",North America
+23.0,Indus – Sênggê Zangbo,3180.0,,1976.0,1081718.0,5533.0,Arabian Sea,"Pakistan (93%), India and China",Asia
+24.0,São Francisco,3180.0,2900.0,1976.0,610000.0,3300.0,Atlantic Ocean,Brazil,South America
+25.0,Syr Darya – Naryn,3078.0,,1913.0,219000.0,703.0,Aral Sea,"Kazakhstan, Kyrgyzstan, Uzbekistan, Tajikistan",Asia
+26.0,Salween (Nu Jiang),3060.0,,1901.0,324000.0,6700.0,Andaman Sea,"China (52.4%), Myanmar (43.9%), Thailand (3.7%)",Asia
+27.0,Saint Lawrence – Niagara – Detroit – Saint Clair – Saint Marys – Saint Louis – North (Great Lakes),3058.0,,1900.0,1030000.0,12500.0,Gulf of Saint Lawrence,"Canada (52.1%), United States (47.9%)",North America
+28.0,Rio Grande,3057.0,,1900.0,570000.0,82.0,Gulf of Mexico,"United States (52.1%), Mexico (47.9%)",North America
+29.0,Lower Tunguska,2989.0,,1857.0,473000.0,3600.0,Yenisei,Russia,Asia
+30.0,Colorado - Green (western U.S.),2945.0,,1830.0,390000.0,1200.0,Gulf of California,"United States, Mexico",North America
+31.0,"Danube – Breg (Donau, Dunăre, Duna, Dunav, Dunaj)",2888.0,,1795.0,801463.0,6452.0,Black Sea,"Romania (28.9%), Hungary (11.7%), Austria (10.3%), Serbia (10.3%), Germany (7.5%), Slovakia (5.8%), Bulgaria (5.2%), Croatia (4.5%), Ukraine (3.8%), Bosnia and Herzegovina, Moldova, Montenegro, Czech Republic, Switzerland, Slovenia, Italy",Europe
+32.0,Irrawaddy River – N'Mai River – Dulong River – Kelaoluo – Gada Qu,2809.0,,1745.8,404200.0,15112.0,Andaman Sea,"China, Myanmar",Asia
+33.0,Zambezi (Zambesi),2740.0,,1703.0,1330000.0,4880.0,Mozambique Channel,"Zambia (41.6%), Angola (18.4%), Zimbabwe (15.6%), Mozambique (11.8%), Malawi (8.0%), Tanzania (2.0%), Namibia, Botswana",Africa
+34.0,Vilyuy,2720.0,,1700.0,454000.0,1480.0,Lena,Russia,Asia
+35.0,Padma - Ganges - Alaknanda (Ganga),2704.0,,1690.0,1024000.0,16000.0,Bay of Bengal,"India, Bangladesh, China, Nepal",Asia
+36.0,Amu Darya – Panj,2620.0,,1628.0,534739.0,1400.0,Aral Sea,"Uzbekistan, Turkmenistan, Tajikistan, Afghanistan",Asia
+37.0,Japurá (Caquetá),2615.0,,1625.0,289000.0,18122.0,Amazon,"Brazil, Colombia",South America
+38.0,Nelson – Saskatchewan – South Saskatchewan – Bow,2570.0,,1597.0,1111890.0,3500.0,Hudson Bay,"Canada, United States",North America
+39.0,Paraguay (Rio Paraguay),2549.0,,1584.0,900000.0,4300.0,Paraná,"Brazil, Paraguay, Bolivia, Argentina",South America
+40.0,Kolyma,2513.0,,1562.0,647000.0,4100.0,East Siberian Sea,Russia,Asia
+41.0,Pilcomayo,2500.0,,1553.0,270000.0,200.0,Paraguay,"Paraguay, Argentina, Bolivia",South America
+42.0,Upper Ob – Katun,2490.0,,1547.0,1040000.0,,Ob,Russia,Asia
+43.0,Ishim,2450.0,,1522.0,177000.0,56.0,Irtysh,"Kazakhstan, Russia",Asia
+44.0,Orange,2432.0,,1511.0,973000.0,365.0,Atlantic Ocean,"South Africa, Namibia, Botswana, Lesotho",Africa
+45.0,Ural,2428.0,,1509.0,237000.0,475.0,Caspian Sea,"Russia, Kazakhstan",Europe
+46.0,Juruá,2410.0,,1499.0,190573.0,6004.0,Amazon,"Peru, Brazil",South America
+47.0,Arkansas,2348.0,,1459.0,505000.0,1066.0,Mississippi,United States,North America
+48.0,Songhua,2309.0,,1435.0,557180.0,2410.0,Amur,China,Asia
+49.0,Olenyok,2292.0,,1424.0,219000.0,1210.0,Laptev Sea,Russia,Asia
+50.0,Dnieper,2287.0,,1421.0,516300.0,1670.0,Black Sea,"Ukraine, Belarus, Russia",Europe
+51.0,Aldan,2273.0,,1412.0,729000.0,5501.0,Lena,Russia,Asia
+52.0,Ubangi – Uele,2270.0,,1410.0,651915.0,5936.0,Congo,"Democratic Republic of the Congo, Central African Republic, Republic of Congo",Africa
+53.0,Negro,2250.0,,1398.0,720114.0,34573.0,Amazon,"Brazil, Venezuela, Colombia",South America
+53.0,Columbia - Snake,2250.0,,1398.0,671000.0,7500.0,Pacific Ocean,"Canada (30%), United States (70%)",North America
+55.0,Tapajós - Teles Pires,2210.0,,1290.0,494254.0,13540.0,Amazon,Brazil,South America
+56.0,Pearl – Xi - Xun - Qian - Hongshui - Nanpan,2200.0,,1376.0,437000.0,10700.0,South China Sea,"China (98.5%), Vietnam (1.5%)",Asia
+57.0,Red (USA),2188.0,,1360.0,78592.0,875.0,Mississippi,United States,North America
+58.0,Kasai,2153.0,,1338.0,880200.0,10000.0,Congo,"Angola, Democratic Republic of the Congo",Africa
+59.0,Ohio – Allegheny,2102.0,,1306.0,490603.0,7957.0,Mississippi,United States,North America
+60.0,Orinoco,2101.0,,1306.0,1014797.0,39000.0,Atlantic Ocean,"Venezuela, Colombia, Guyana",South America
+61.0,Tarim,2100.0,,1305.0,1020000.0,,Lop Nur,China,Asia
+61.0,Xingu,2100.0,,1305.0,520292.0,10023.0,Amazon,Brazil,South America
+63.0,Jubba – Shebelle,2064.0,,1282.0,749000.0,,Indian Ocean,"Ethiopia, Somalia",Africa
+64.0,Brazos - Double Mountain Fork - North Fork - Blackwater Draw,2060.0,,1280.0,116000.0,237.5,Gulf of Mexico,United States,North America
+65.0,Northern Salado,2010.0,,1249.0,203000.0,,Paraná,Argentina,South America
+66.0,Içá (Putumayo),2005.0,,1246.0,120545.0,8520.0,Amazon,"Brazil, Peru, Colombia, Ecuador",South America
+67.0,Vitim,1978.0,,1229.0,225000.0,1937.0,Lena,Russia,Asia
+68.0,Chenab,974.0,,675.0,160000.0,977.3,Indus,"India, Pakistan",Asia
+69.0,Tigris,1950.0,,1212.0,375000.0,1014.0,Shatt al-Arab,"Turkey, Iraq, Syria, Iran",Asia
+70.0,Don,1870.0,,1162.0,425600.0,935.0,Sea of Azov,"Russia, Ukraine",Europe
+71.0,Stony Tunguska,1865.0,,1159.0,240000.0,1750.0,Yenisey,Russia,Asia
+72.0,Pechora,1809.0,,1124.0,312041.0,4823.0,Barents Sea,Russia,Europe
+73.0,Kama,1805.0,,1122.0,507000.0,4100.0,Volga,Russia,Europe
+74.0,Limpopo,1800.0,,1118.0,413000.0,313.4,Indian Ocean,"Mozambique, Zimbabwe, South Africa, Botswana",Africa
+75.0,Chulym,1799.0,,1118.0,134000.0,,Ob,Russia,Asia
+76.0,Guaviare,1760.0,,1090.0,151607.0,7529.0,Orinoco,Colombia,South America
+77.0,Marañón,1737.0,,1079.0,364873.0,16708.0,Amazon,Peru,South America
+78.0,Indigirka,1726.0,,1072.0,360400.0,1810.0,East Siberian Sea,Russia,Asia
+79.0,Platte,1690.0,,1050.0,219900.0,199.3,Missouri,United States,North America
+80.0,Senegal,1641.0,,1020.0,419659.0,680.0,Atlantic Ocean,"Guinea, Senegal, Mali, Mauritania",Africa
+81.0,Khatanga – Kotuy,1636.0,,1017.0,364000.0,3200.0,Laptev Sea,Russia,Asia
+82.0,Upper Jubba - Ganale Dorya,1634.0,,1015.0,214441.0,316.0,Jubba River,"Ethiopia (69%), Somalia (27%), Kenya (5%)",Africa
+83.0,Uruguay,1610.0,,1000.0,353451.0,7058.0,Atlantic Ocean,"Uruguay, Argentina, Brazil",South America
+84.0,Churchill,1609.0,,1000.0,281300.0,1200.0,Hudson Bay,Canada,North America
+85.0,Blue Nile,1600.0,,994.0,326400.0,1548.0,Nile,"Ethiopia, Sudan",Africa
+85.0,Okavango (Cubango),1600.0,,994.0,530000.0,475.0,Okavango Delta,"Namibia, Angola, Botswana",Africa
+85.0,Volta,1600.0,,994.0,407093.0,1210.0,Gulf of Guinea,"Ghana, Burkina Faso, Togo, Côte d'Ivoire, Benin",Africa
+88.0,Beni,1599.0,,994.0,283350.0,8900.0,Madeira,Bolivia,South America
+89.0,Shilka - Onon,1592.0,,989.0,206000.0,440.0,Amur,"Russia (86%), Mongolia (14%)",Asia
+90.0,Tobol,1591.0,,989.0,426000.0,805.0,Irtysh,"Kazakhstan, Russia",Asia
+91.0,Alazeya,1590.0,,988.0,64700.0,320.0,East Siberian Sea,Russia,Asia
+92.0,Kafue,1576.0,,979.0,155000.0,320.0,Zambezi,"Zambia (99.6%), Democratic Republic of the Congo (0.4%)",Africa
+93.0,Yalong,1571.0,,976.0,128444.0,1810.0,Yangtze,China,Asia
+94.0,Magdalena,1550.0,,963.0,263858.0,8058.0,Caribbean Sea,Colombia,South America
+95.0,Han,1532.0,,952.0,174300.0,1632.0,Yangtze,China,Asia
+96.0,Kura/Mt'k'vari,1515.0,,941.0,188400.0,575.0,Caspian Sea,"Turkey, Georgia, Azerbaijan",Asia
+97.0,Oka,1500.0,,932.0,245000.0,1310.0,Volga,Russia,Europe
+97.0,Upper Murray,1500.0,,932.0,260000.0,,Lower Murray,Australia,Australia
+99.0,Yana - Sartang,1492.0,,927.0,238000.0,1110.0,Laptev Sea,Russia,Asia
+100.0,Pecos,1490.0,,926.0,115000.0,7.5,Rio Grande,United States,North America
+101.0,Murrumbidgee River,1485.0,,923.0,84917.0,120.0,Murray River,Australia,Australia
+102.0,Upper Yenisey – Little Yenisey (Kaa-Hem),1480.0,,920.0,360000.0,,Yenisey,"Russia, Mongolia",Asia
+103.0,Godavari,1465.0,,910.0,312812.0,3061.0,Bay of Bengal,India,Asia
+104.0,Sangha - Ngoko-Dja,1459.0,,907.0,233740.0,,Congo,"Cameroon (45%), Republic of Congo (31%), Central African Republic (25%)",Africa
+105.0,Vaal,1458.0,,906.0,196438.0,125.0,Orange,South Africa,Africa
+106.0,Satluj,1450.0,,900.0,395000.0,2946.66,Chenab,"China, India, Pakistan",Asia
+107.0,Ili (Yili),1439.0,,870.0,140000.0,480.0,Lake Balkhash,"China, Kazakhstan",Asia
+108.0,Olyokma,1436.0,,892.0,210000.0,2110.0,Lena,Russia,Asia
+109.0,Upper Columbia,1430.0,,889.0,292316.0,3364.0,Columbia,"United States, Canada",North America
+110.0,Upper Tocantins,1427.0,,887.0,310000.0,,Tocantins,Brazil,South America
+111.0,Belaya,1420.0,,882.0,142000.0,858.0,Kama,Russia,Europe
+111.0,Cooper – Barcoo,1420.0,,880.0,297950.0,36.0,Lake Eyre,Australia,Australia
+113.0,Dniester,1411.0,1352.0,877.0,72100.0,310.0,Black Sea,"Ukraine, Moldova",Europe
+114.0,Taz,1401.0,,871.0,150000.0,1450.0,Taz Estuary,Russia,Asia
+115.0,Benue,1400.0,,870.0,319000.0,3477.0,Niger,"Cameroon, Nigeria",Africa
+115.0,Chari,1400.0,,870.0,548747.0,1059.0,Lake Chad,"Chad, Cameroon, Niger, Nigeria",Africa
+115.0,Parnaíba,1400.0,,870.0,344112.0,,Atlantic Ocean,Brazil,South America
+115.0,Warburton – Georgina,1400.0,,870.0,408005.0,60.0,Lake Eyre,Australia,Australia
+119.0,Colorado (Texas),1387.0,,862.0,103000.0,73.9,Gulf of Mexico,United States,North America
+120.0,Yamuna,1376.0,,855.0,366223.0,2950.0,Ganges,India,Asia
+121.0,Apaporis,1370.0,,851.0,57430.6,4092.0,Japurá,"Colombia (93%), Brazil (7%),",South America
+121.0,Nen (Nonni),1370.0,,851.0,270000.0,,Songhua,China,Asia
+121.0,Vyatka,1370.0,,851.0,129000.0,890.0,Kama,Russia,Europe
+124.0,Fraser,1368.0,,850.0,220000.0,3475.0,Pacific Ocean,"Canada, United States",North America
+125.0,Grande,1360.0,,845.0,143000.0,,Paraná,Brazil,South America
+126.0,Kızıl River,1355.0,,734.0,115000.0,400.0,Black Sea,Turkey,Asia
+127.0,Madre de Dios,1347.0,,837.0,125000.0,4915.0,Beni,"Peru, Bolivia",South America
+128.0,Liao - Xiliao -Laoha,1345.0,,836.0,232000.0,500.0,Bohai Sea,China,Asia
+129.0,Lachlan River,1339.0,,832.0,84700.0,49.0,Murrumbidgee River,Australia,Australia
+130.0,Narmada,1333.0,,828.0,98796.0,1447.0,Arabian Sea,India,Asia
+131.0,Hai,1329.0,,826.0,318200.0,717.0,Bohai Sea,China,Asia
+132.0,Branco - Uraricoera,1326.0,,824.0,192393.0,6469.0,Rio Negro,"Brazil (96%), Guyana (7%), Venezuela (1%)",South America
+133.0,Iguaçu,1320.0,,820.0,67537.0,1746.0,Paraná,"Brazil, Argentina",South America
+134.0,Taseyeva - Chuna,1319.0,,820.0,128000.0,740.0,Angara,Russia,Asia
+135.0,Javari,1309.0,,814.0,109680.0,5225.0,Amazon,"Brazil (78%), Peru (22%)",South America
+136.0,Northern Dvina – Sukhona,1302.0,,809.0,350496.0,3416.0,White Sea,Russia,Europe
+137.0,Inírida,1300.0,,808.0,53816.9,3385.0,Guaviare,Colombia,South America
+137.0,Iriri,1300.0,,808.0,141943.0,3028.0,Xingu,Brazil,South America
+137.0,Neva - Vuoksi,1300.0,,808.0,282300.0,2628.0,Gulf of Finland,"Russia, Finland, Belarus",Europe
+140.0,Ruki,1296.0,,805.0,173800.0,4450.0,Congo,Democratic Republic of the Congo,Africa
+141.0,Krishna,1290.0,,800.0,258948.0,2213.0,Bay of Bengal,India,Asia
+142.0,Lomami,1280.0,,795.0,110000.0,,Congo,Democratic Republic of the Congo,Africa
+143.0,Ottawa,1271.0,,790.0,146300.0,1950.0,Saint Lawrence,Canada,North America
+144.0,Rio Grande de Santiago - Lerma,1270.0,,789.0,119543.0,320.0,Pacific Ocean,Mexico,North America
+145.0,Guaporé (Itenez),1260.0,,780.0,341000.0,2430.0,Mamoré,"Brazil, Bolivia",South America
+146.0,Red (Canada) - Assiniboine - Souris,1260.0,,780.0,287500.0,244.0,Lake Winnipeg,"Canada (56%), US (44%)",North America
+147.0,Elbe – Vltava,1252.0,,778.0,148268.0,711.0,North Sea,"Germany, Czech Republic",Europe
+148.0,Zeya,1242.0,,772.0,233000.0,1810.0,Amur,Russia,Asia
+149.0,Juruena,1240.0,,771.0,192628.0,4936.7,Tapajós,Brazil,South America
+150.0,Upper Mississippi,1236.0,,768.0,450000.0,4800.0,Mississippi,United States,North America
+151.0,Rhine,1233.0,,768.0,185000.0,2330.0,North Sea,"Germany (57.3%), Switzerland (15.1%), Netherlands (12.3%), France (12.2%), Luxembourg (1.4%), Austria (1.3%), Belgium (0.4%), Liechtenstein (0.1%), Italy (0.03%)",Europe
+152.0,Athabasca,1231.0,,765.0,95300.0,783.0,Mackenzie,Canada,North America
+153.0,Markha,1231.0,,765.0,99000.0,405.0,Vilyuy,Russia,Asia
+154.0,Canadian,1223.0,,760.0,123220.0,182.2,Arkansas,United States,North America
+155.0,North Saskatchewan,1220.0,,758.0,122800.0,238.0,Saskatchewan,Canada,North America
+156.0,Kansas - Republican,1218.0,,757.0,155690.0,205.0,Missouri,United States,North America
+157.0,Vistula – Narew - Bug,1213.0,,754.0,194424.0,1080.0,Baltic Sea,"Poland, Belarus, Ukraine, Slovakia",Europe
+158.0,Awash,1200.0,,746.0,69197.0,152.0,Lake Abbe,"Ethiopia, Djibouti",Africa
+158.0,Shire,1200.0,,746.0,160000.0,486.0,Zambezi,"Mozambique, Malawi",Africa
+158.0,Ogooué (or Ogowe),1200.0,,746.0,223856.0,5890.0,Atlantic Ocean,"Gabon, Republic of the Congo",Africa
+161.0,Fimi - Lukenie,1194.0,,742.0,133432.0,,Kasai,Democratic Republic of the Congo,Africa
+162.0,Mobile,1192.0,,741.0,115000.0,1900.0,Gulf of Mexico,United States,North America
+163.0,Lukuga,1184.0,,736.0,244500.0,,Lualaba,"Tanzania (62%), Democratic Republic of the Congo (26%), Zambia (6%), Burundi (5%), Rwanda (2%)",Africa
+164.0,Min - Dadu,1182.0,,734.0,133000.0,2850.0,Yangtze,China,Asia
+165.0,Markha,1181.0,,734.0,99000.0,405.0,Vilyuy,Russia,Asia
+166.0,Aripuanã,1175.0,,730.0,147224.0,4064.0,Madeira,Brazil,South America
+167.0,Milk,1173.0,,729.0,62000.0,17.5,Missouri,"United States, Canada",North America
+168.0,Mun - Chi,1162.0,,722.0,119180.0,725.0,Mekong River,Thailand,Asia
+168.0,White,1162.0,,722.0,71910.0,834.8,Mississippi,United States,North America
+170.0,Chindwin,1158.0,,720.0,114685.0,4740.0,Ayeyarwady,Myanmar,Asia
+171.0,Sankuru,1150.0,,715.0,150000.0,,Kasai,Democratic Republic of the Congo,Africa
+171.0,Wu,1150.0,,715.0,80300.0,1108.0,Yangtze,China,Asia
+173.0,Red (Asia),1149.0,,714.0,143700.0,4300.0,Gulf of Tonkin,"China, Vietnam",Asia
+174.0,James (Dakotas),1143.0,,710.0,54240.0,18.3,Missouri,United States,North America
+175.0,Kapuas,1143.0,,710.0,98749.0,6012.0,South China Sea,Indonesia,Asia
+176.0,Paraíba do Sul,1137.0,,696.0,56000.0,,Atlantic Ocean,Brazil,South America
+177.0,Yobe - Hadejia,1135.0,,705.0,183009.0,,Lake Chad,"Nigeria (68%), Niger (32%)",Africa
+178.0,Desna,1130.0,,702.0,88900.0,360.0,Dnieper,"Russia, Belarus, Ukraine",Europe
+178.0,Helmand,1130.0,,702.0,150000.0,,Hamun-i-Helmand,"Afghanistan, Iran",Asia
+178.0,Tietê,1130.0,,702.0,72168.0,937.0,Paraná,Brazil,South America
+178.0,Vychegda,1130.0,,702.0,121000.0,1160.0,Northern Dvina,Russia,Europe
+182.0,Sepik,1126.0,,700.0,77700.0,5000.0,Pacific Ocean,"Papua New Guinea, Indonesia",Asia
+182.0,Sobat - Pibor,1126.0,,700.0,225000.0,412.0,White Nile,"South Sudan (60%), Ethiopia (29%), Kenya (10%), Uganda (2%)",Africa
+184.0,Orkhon,1124.0,,698.0,132835.0,66.0,Selenga,Mongolia,Asia
+185.0,Cimarron,1123.0,,698.0,49100.0,32.9,Arkansas,United States,North America
+186.0,Anadyr,1120.0,,696.0,191000.0,2020.0,Gulf of Anadyr,Russia,Asia
+187.0,Jialing River,1119.0,,695.0,160000.0,,Yangtze,China,Asia
+188.0,Liard,1115.0,,693.0,277100.0,2434.0,Mackenzie,Canada,North America
+189.0,Omolon,1114.0,,692.0,113000.0,,Kolyma,Russia,Asia
+190.0,Mamberamo River,1112.0,,691.0,78992.0,5923.0,Pacific Ocean,Indonesia,Asia
+191.0,Cumberland,1105.0,,687.0,46830.0,862.0,Mississippi,United States,North America
+192.0,Omo,1104.0,,686.0,86657.0,915.5,Lake Turkana,Ethiopia,Africa
+193.0,Bani,1100.0,,684.0,146570.0,,Niger,"Mali (80%), Ivory Coast (15%), Burkina Faso (5%), Guinea (0.1%)",Africa
+193.0,Huallaga,1100.0,,684.0,90000.0,3800.0,Marañón,Peru,South America
+193.0,Kwango,1100.0,,684.0,263500.0,2700.0,Kasai,"Angola, Democratic Republic of the Congo",Africa
+193.0,Draa,1100.0,,684.0,95000.0,,Atlantic Ocean,Morocco,Africa
+197.0,Gambia,1094.0,,680.0,78000.0,,Atlantic Ocean,"The Gambia, Senegal, Guinea",Africa
+198.0,Tyung,1092.0,,679.0,49800.0,,Vilyuy,Russia,Asia
+199.0,Barito River,1090.0,,680.0,81675.0,5497.0,Java Sea,Indonesia,Asia
+200.0,Maya,1087.0,,675.0,171000.0,1180.0,Aldan,Russia,Asia
+201.0,Yellowstone,1080.0,,671.0,114260.0,390.0,Missouri,United States,North America
+201.0,Ghaghara,1080.0,,671.0,127950.0,2990.0,Ganges,"India, Nepal, China",Asia
+203.0,Huai River,1078.0,,670.0,270000.0,1110.0,Yangtze,China,Asia
+204.0,Aras,1072.0,,665.0,102000.0,285.0,Kura,"Turkey, Armenia, Azerbaijan, Iran",Asia
+205.0,Chu,1067.0,,663.0,62500.0,,none,"Kyrgyzstan, Kazakhstan",Asia
+205.0,Sanaga-Djérem,1067.0,,663.0,140000.0,2072.0,Bight of Biafra,"Cameroon, Nigeria, Central African Republic",Africa
+207.0,Seversky Donets,1053.0,1078.0,654.0,98900.0,159.0,Don,"Russia, Ukraine",Europe
+208.0,Bermejo,1050.0,,652.0,125000.0,,Paraguay,"Argentina, Bolivia",South America
+208.0,Cunene,1050.0,,652.0,108943.0,,Atlantic Ocean,"Angola (85%), Namibia (15%)",Africa
+208.0,Fly,1050.0,,652.0,75800.0,6500.0,Gulf of Papua,"Papua New Guinea, Indonesia",Asia
+208.0,Kuskokwim,1050.0,,652.0,120000.0,1900.0,Bering Sea,United States,North America
+212.0,Tennessee,1049.0,,652.0,105870.0,1998.0,Ohio,United States,North America
+213.0,Oder – Warta,1045.0,,649.0,118861.0,550.0,Baltic Sea,"Poland, Germany, Czech Republic",Europe
+214.0,Apure,1038.0,,645.0,167000.0,2300.0,Orinoco,"Venezuela (99.8%), Colombia (0.2%)",South America
+215.0,Logone,1033.0,,642.0,78000.0,492.0,Chari,"Chad (53%), Cameroon (34%), Central African Republic (14%)",Africa
+216.0,Aruwimi,1030.0,,640.0,116100.0,2200.0,Congo,Democratic Republic of the Congo,Africa
+217.0,Chambal,1024.0,,636.0,143219.0,456.0,Yamuna,India,Asia
+217.0,Pur,1024.0,,636.0,112000.0,,Taz Estuary,Russia,Asia
+219.0,Daugava,1020.0,,634.0,87900.0,678.0,Gulf of Riga,"Latvia, Belarus, Russia",Europe
+220.0,Gila,1015.0,,631.0,151000.0,7.0,Colorado (western U.S.),United States,North America
+221.0,Essequibo,1014.0,,630.0,156828.0,5136.0,Atlantic Ocean,"Guyana, Venezuela",South America
+222.0,Loire,1012.0,,629.0,115271.0,840.0,Atlantic Ocean,France,Europe
+223.0,Khopyor,1010.0,,628.0,61100.0,150.0,Don,Russia,Europe
+224.0,Tagus (Tajo/Tejo),1006.0,,625.0,80100.0,444.0,Atlantic Ocean,"Spain, Portugal",Europe
+225.0,Flinders,1004.0,,624.0,109000.0,122.0,Gulf of Carpentaria,Australia,Australia
+226.0,Koksoak,1000.0,,621.0,136262.0,2800.0,Ungava Bay,Canada,North America
+226.0,Usumacinta,1000.0,,621.0,134400.0,,Gulf of Mexico,"Mexico, Guatemala",North America

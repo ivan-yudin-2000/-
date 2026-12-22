@@ -1,0 +1,228 @@
+rank,river,main_name,continent,length_km,length_km_alt,length_mi,drainage_area_km2,discharge_m3s,specific_runoff_ls_km2,outflow,outflow_type,countries,n_countries,main_country,system_parts,km_per_mile
+1,Nile – White Nile – Kagera – Nyabarongo – Mwogo – Rukarara,Nile,Africa,6650,7088.0,4130,3254555,2490.0,0.77,Mediterranean,sea_ocean,"Ethiopia, Eritrea, Sudan, Uganda, Tanzania, Kenya, Rwanda, Burundi, Egypt, Democratic Republic of the Congo, South Sudan",11,Ethiopia,6,1.6102
+2,Amazon – Ucayali – Tambo – Ene – Mantaro,Amazon,South America,6400,6575.0,3976,7000000,230000.0,32.86,Atlantic Ocean,sea_ocean,"Brazil, Peru, Colombia",3,Brazil,5,1.6097
+3,Yangtze – Jinsha – Tongtian – Dangqu (Chang Jiang),Yangtze,Asia,6300,6418.0,3917,1970000,31900.0,16.19,East China Sea,sea_ocean,China,1,China,4,1.6084
+4,Mississippi – Missouri – Jefferson – Beaverhead – Red Rock – Hell Roaring,Mississippi,North America,6275,,3902,3248000,21300.0,6.56,Gulf of Mexico,sea_ocean,"United States (98.5%), Canada (1.5%)",2,United States,6,1.6081
+5,Yenisey – Angara – Selenga – Ider,Yenisey,Asia,5539,,3445,2580000,20200.0,7.83,Kara Sea,sea_ocean,"Russia (97%), Mongolia (2.9%)",2,Russia,4,1.6078
+6,Yellow River (Huang He),Yellow River,Asia,5464,,3395,752546,2571.0,3.42,Bohai Sea,sea_ocean,China,1,China,1,1.6094
+7,Ob – Irtysh,Ob,Asia,5410,,3364,2990000,13100.0,4.38,Gulf of Ob,sea_ocean,"Russia, Kazakhstan, China, Mongolia",4,Russia,2,1.6082
+8,Río de la Plata – Paraná – Rio Grande,Río de la Plata,South America,4880,,3030,3182064,27225.0,8.56,Río de la Plata,sea_ocean,"Brazil (46.7%), Argentina (27.7%), Paraguay (13.5%), Bolivia (8.3%), Uruguay (3.8%)",5,Brazil,3,1.6106
+9,Congo – Lualaba - Luvua - Luapula - Chambeshi (Zaïre),Congo,Africa,4700,,2922,3680000,41400.0,11.25,Atlantic Ocean,sea_ocean,"Democratic Republic of the Congo, Central African Republic, Angola, Republic of the Congo, Tanzania, Cameroon, Zambia, Burundi, Rwanda",9,Democratic Republic of the Congo,5,1.6085
+10,Amur – Argun (Heilong Jiang),Amur,Asia,4444,,2763,1855000,12360.0,6.66,Sea of Okhotsk,sea_ocean,"Russia, China, Mongolia",3,Russia,2,1.6084
+11,Lena,Lena,Asia,4400,,2736,2490000,18300.0,7.35,Laptev Sea,sea_ocean,Russia,1,Russia,1,1.6082
+12,Mekong (Lancang Jiang),Mekong,Asia,4350,,2705,810000,16010.0,19.77,South China Sea,sea_ocean,"China, Myanmar, Laos, Thailand, Cambodia, Vietnam",6,China,1,1.6081
+13,Mackenzie – Slave – Peace – Finlay,Mackenzie,North America,4241,,2637,1805200,9800.0,5.43,Beaufort Sea,sea_ocean,Canada,1,Canada,4,1.6083
+14,Niger,Niger,Africa,4200,,2611,2117700,8570.0,4.05,Gulf of Guinea,sea_ocean,"Nigeria (26.6%), Mali (25.6%), Niger (23.6%), Algeria (7.6%), Guinea (4.5%), Cameroon (4.2%), Burkina Faso (3.9%), Côte d'Ivoire, Benin, Chad",10,Nigeria,1,1.6086
+15,Brahmaputra – Yarlung Tsangpo,Brahmaputra,Asia,3969,,2466,712035,27000.0,37.92,Ganges,river,"India (58.0%), China (28.8%), Bangladesh (6.6%), Disputed India/China (4.2%), Bhutan (2.4%)",5,India,2,1.6095
+16,Murray – Darling – Culgoa – Balonne – Condamine,Murray,Australia,3672,,2282,1061000,767.0,0.72,Southern Ocean,sea_ocean,Australia,1,Australia,5,1.6091
+17,Tocantins – Araguaia,Tocantins,South America,3650,,2270,950000,17600.0,18.53,"Atlantic Ocean (Marajó Bay), Amazon Delta",sea_ocean,Brazil,1,Brazil,2,1.6079
+18,Volga,Volga,Europe,3645,,2266,1380000,8380.0,6.07,Caspian Sea,inland,Russia,1,Russia,1,1.6086
+19,Shatt al-Arab – Euphrates – Murat,Shatt al-Arab,Asia,3596,,2236,938173,3350.0,3.57,Persian Gulf,sea_ocean,"Iraq, Turkey, Syria, Iran",4,Iraq,3,1.6082
+20,Madeira – Mamoré – Grande – Caine – Rocha,Madeira,South America,3380,,2100,1485200,31200.0,21.01,Amazon,river,"Brazil, Bolivia, Peru",3,Brazil,5,1.6095
+21,Purús,Purús,South America,3211,,1995,376600,11207.0,29.76,Amazon,river,"Brazil, Peru",2,Brazil,1,1.6095
+22,Yukon,Yukon,North America,3185,,1980,854700,7000.0,8.19,Bering Sea,sea_ocean,"United States (59.8%), Canada (40.2%)",2,United States,1,1.6086
+23,Indus – Sênggê Zangbo,Indus,Asia,3180,,1976,1081718,5533.0,5.12,Arabian Sea,sea_ocean,"Pakistan (93%), India and China",2,Pakistan,2,1.6093
+24,São Francisco,São Francisco,South America,3180,2900.0,1976,610000,3300.0,5.41,Atlantic Ocean,sea_ocean,Brazil,1,Brazil,1,1.6093
+25,Syr Darya – Naryn,Syr Darya,Asia,3078,,1913,219000,703.0,3.21,Aral Sea,inland,"Kazakhstan, Kyrgyzstan, Uzbekistan, Tajikistan",4,Kazakhstan,2,1.609
+26,Salween (Nu Jiang),Salween,Asia,3060,,1901,324000,6700.0,20.68,Andaman Sea,sea_ocean,"China (52.4%), Myanmar (43.9%), Thailand (3.7%)",3,China,1,1.6097
+27,Saint Lawrence – Niagara – Detroit – Saint Clair – Saint Marys – Saint Louis – North (Great Lakes),Saint Lawrence,North America,3058,,1900,1030000,12500.0,12.14,Gulf of Saint Lawrence,sea_ocean,"Canada (52.1%), United States (47.9%)",2,Canada,7,1.6095
+28,Rio Grande,Rio Grande,North America,3057,,1900,570000,82.0,0.14,Gulf of Mexico,sea_ocean,"United States (52.1%), Mexico (47.9%)",2,United States,1,1.6089
+29,Lower Tunguska,Lower Tunguska,Asia,2989,,1857,473000,3600.0,7.61,Yenisei,river,Russia,1,Russia,1,1.6096
+30,Colorado - Green (western U.S.),Colorado,North America,2945,,1830,390000,1200.0,3.08,Gulf of California,sea_ocean,"United States, Mexico",2,United States,2,1.6093
+31,"Danube – Breg (Donau, Dunăre, Duna, Dunav, Dunaj)",Danube,Europe,2888,,1795,801463,6452.0,8.05,Black Sea,sea_ocean,"Romania (28.9%), Hungary (11.7%), Austria (10.3%), Serbia (10.3%), Germany (7.5%), Slovakia (5.8%), Bulgaria (5.2%), Croatia (4.5%), Ukraine (3.8%), Bosnia and Herzegovina, Moldova, Montenegro, Czech Republic, Switzerland, Slovenia, Italy",16,Romania,2,1.6089
+32,Irrawaddy River – N'Mai River – Dulong River – Kelaoluo – Gada Qu,Irrawaddy River,Asia,2809,,1745,404200,15112.0,37.39,Andaman Sea,sea_ocean,"China, Myanmar",2,China,5,1.609
+33,Zambezi (Zambesi),Zambezi,Africa,2740,,1703,1330000,4880.0,3.67,Mozambique Channel,sea_ocean,"Zambia (41.6%), Angola (18.4%), Zimbabwe (15.6%), Mozambique (11.8%), Malawi (8.0%), Tanzania (2.0%), Namibia, Botswana",8,Zambia,1,1.6089
+34,Vilyuy,Vilyuy,Asia,2720,,1700,454000,1480.0,3.26,Lena,river,Russia,1,Russia,1,1.6
+35,Padma - Ganges - Alaknanda (Ganga),Padma,Asia,2704,,1690,1024000,16000.0,15.62,Bay of Bengal,sea_ocean,"India, Bangladesh, China, Nepal",4,India,3,1.6
+36,Amu Darya – Panj,Amu Darya,Asia,2620,,1628,534739,1400.0,2.62,Aral Sea,inland,"Uzbekistan, Turkmenistan, Tajikistan, Afghanistan",4,Uzbekistan,2,1.6093
+37,Japurá (Caquetá),Japurá,South America,2615,,1625,289000,18122.0,62.71,Amazon,river,"Brazil, Colombia",2,Brazil,1,1.6092
+38,Nelson – Saskatchewan – South Saskatchewan – Bow,Nelson,North America,2570,,1597,1111890,3500.0,3.15,Hudson Bay,sea_ocean,"Canada, United States",2,Canada,4,1.6093
+39,Paraguay (Rio Paraguay),Paraguay,South America,2549,,1584,900000,4300.0,4.78,Paraná,river,"Brazil, Paraguay, Bolivia, Argentina",4,Brazil,1,1.6092
+40,Kolyma,Kolyma,Asia,2513,,1562,647000,4100.0,6.34,East Siberian Sea,sea_ocean,Russia,1,Russia,1,1.6088
+41,Pilcomayo,Pilcomayo,South America,2500,,1553,270000,200.0,0.74,Paraguay,river,"Paraguay, Argentina, Bolivia",3,Paraguay,1,1.6098
+42,Upper Ob – Katun,Upper Ob,Asia,2490,,1547,1040000,,,Ob,river,Russia,1,Russia,2,1.6096
+43,Ishim,Ishim,Asia,2450,,1522,177000,56.0,0.32,Irtysh,river,"Kazakhstan, Russia",2,Kazakhstan,1,1.6097
+44,Orange,Orange,Africa,2432,,1511,973000,365.0,0.38,Atlantic Ocean,sea_ocean,"South Africa, Namibia, Botswana, Lesotho",4,South Africa,1,1.6095
+45,Ural,Ural,Europe,2428,,1509,237000,475.0,2.0,Caspian Sea,inland,"Russia, Kazakhstan",2,Russia,1,1.609
+46,Juruá,Juruá,South America,2410,,1499,190573,6004.0,31.5,Amazon,river,"Peru, Brazil",2,Peru,1,1.6077
+47,Arkansas,Arkansas,North America,2348,,1459,505000,1066.0,2.11,Mississippi,river,United States,1,United States,1,1.6093
+48,Songhua,Songhua,Asia,2309,,1435,557180,2410.0,4.33,Amur,river,China,1,China,1,1.6091
+49,Olenyok,Olenyok,Asia,2292,,1424,219000,1210.0,5.53,Laptev Sea,sea_ocean,Russia,1,Russia,1,1.6096
+50,Dnieper,Dnieper,Europe,2287,,1421,516300,1670.0,3.23,Black Sea,sea_ocean,"Ukraine, Belarus, Russia",3,Ukraine,1,1.6094
+51,Aldan,Aldan,Asia,2273,,1412,729000,5501.0,7.55,Lena,river,Russia,1,Russia,1,1.6098
+52,Ubangi – Uele,Ubangi,Africa,2270,,1410,651915,5936.0,9.11,Congo,river,"Democratic Republic of the Congo, Central African Republic, Republic of Congo",3,Democratic Republic of the Congo,2,1.6099
+53,Negro,Negro,South America,2250,,1398,720114,34573.0,48.01,Amazon,river,"Brazil, Venezuela, Colombia",3,Brazil,1,1.6094
+53,Columbia - Snake,Columbia,North America,2250,,1398,671000,7500.0,11.18,Pacific Ocean,sea_ocean,"Canada (30%), United States (70%)",2,Canada,2,1.6094
+55,Tapajós - Teles Pires,Tapajós,South America,2210,,1290,494254,13540.0,27.39,Amazon,river,Brazil,1,Brazil,2,1.7132
+56,Pearl – Xi - Xun - Qian - Hongshui - Nanpan,Pearl,Asia,2200,,1376,437000,10700.0,24.49,South China Sea,sea_ocean,"China (98.5%), Vietnam (1.5%)",2,China,6,1.5988
+57,Red (USA),Red,North America,2188,,1360,78592,875.0,11.13,Mississippi,river,United States,1,United States,1,1.6088
+58,Kasai,Kasai,Africa,2153,,1338,880200,10000.0,11.36,Congo,river,"Angola, Democratic Republic of the Congo",2,Angola,1,1.6091
+59,Ohio – Allegheny,Ohio,North America,2102,,1306,490603,7957.0,16.22,Mississippi,river,United States,1,United States,2,1.6095
+60,Orinoco,Orinoco,South America,2101,,1306,1014797,39000.0,38.43,Atlantic Ocean,sea_ocean,"Venezuela, Colombia, Guyana",3,Venezuela,1,1.6087
+61,Tarim,Tarim,Asia,2100,,1305,1020000,,,Lop Nur,inland,China,1,China,1,1.6092
+61,Xingu,Xingu,South America,2100,,1305,520292,10023.0,19.26,Amazon,river,Brazil,1,Brazil,1,1.6092
+63,Jubba – Shebelle,Jubba,Africa,2064,,1282,749000,,,Indian Ocean,sea_ocean,"Ethiopia, Somalia",2,Ethiopia,2,1.61
+64,Brazos - Double Mountain Fork - North Fork - Blackwater Draw,Brazos,North America,2060,,1280,116000,237.5,2.05,Gulf of Mexico,sea_ocean,United States,1,United States,4,1.6094
+65,Northern Salado,Northern Salado,South America,2010,,1249,203000,,,Paraná,river,Argentina,1,Argentina,1,1.6093
+66,Içá (Putumayo),Içá,South America,2005,,1246,120545,8520.0,70.68,Amazon,river,"Brazil, Peru, Colombia, Ecuador",4,Brazil,1,1.6091
+67,Vitim,Vitim,Asia,1978,,1229,225000,1937.0,8.61,Lena,river,Russia,1,Russia,1,1.6094
+68,Chenab,Chenab,Asia,974,,675,160000,977.3,6.11,Indus,river,"India, Pakistan",2,India,1,1.443
+69,Tigris,Tigris,Asia,1950,,1212,375000,1014.0,2.7,Shatt al-Arab,river,"Turkey, Iraq, Syria, Iran",4,Turkey,1,1.6089
+70,Don,Don,Europe,1870,,1162,425600,935.0,2.2,Sea of Azov,sea_ocean,"Russia, Ukraine",2,Russia,1,1.6093
+71,Stony Tunguska,Stony Tunguska,Asia,1865,,1159,240000,1750.0,7.29,Yenisey,river,Russia,1,Russia,1,1.6091
+72,Pechora,Pechora,Europe,1809,,1124,312041,4823.0,15.46,Barents Sea,sea_ocean,Russia,1,Russia,1,1.6094
+73,Kama,Kama,Europe,1805,,1122,507000,4100.0,8.09,Volga,river,Russia,1,Russia,1,1.6087
+74,Limpopo,Limpopo,Africa,1800,,1118,413000,313.4,0.76,Indian Ocean,sea_ocean,"Mozambique, Zimbabwe, South Africa, Botswana",4,Mozambique,1,1.61
+75,Chulym,Chulym,Asia,1799,,1118,134000,,,Ob,river,Russia,1,Russia,1,1.6091
+76,Guaviare,Guaviare,South America,1760,,1090,151607,7529.0,49.66,Orinoco,river,Colombia,1,Colombia,1,1.6147
+77,Marañón,Marañón,South America,1737,,1079,364873,16708.0,45.79,Amazon,river,Peru,1,Peru,1,1.6098
+78,Indigirka,Indigirka,Asia,1726,,1072,360400,1810.0,5.02,East Siberian Sea,sea_ocean,Russia,1,Russia,1,1.6101
+79,Platte,Platte,North America,1690,,1050,219900,199.3,0.91,Missouri,river,United States,1,United States,1,1.6095
+80,Senegal,Senegal,Africa,1641,,1020,419659,680.0,1.62,Atlantic Ocean,sea_ocean,"Guinea, Senegal, Mali, Mauritania",4,Guinea,1,1.6088
+81,Khatanga – Kotuy,Khatanga,Asia,1636,,1017,364000,3200.0,8.79,Laptev Sea,sea_ocean,Russia,1,Russia,2,1.6087
+82,Upper Jubba - Ganale Dorya,Upper Jubba,Africa,1634,,1015,214441,316.0,1.47,Jubba River,river,"Ethiopia (69%), Somalia (27%), Kenya (5%)",3,Ethiopia,2,1.6099
+83,Uruguay,Uruguay,South America,1610,,1000,353451,7058.0,19.97,Atlantic Ocean,sea_ocean,"Uruguay, Argentina, Brazil",3,Uruguay,1,1.61
+84,Churchill,Churchill,North America,1609,,1000,281300,1200.0,4.27,Hudson Bay,sea_ocean,Canada,1,Canada,1,1.609
+85,Blue Nile,Blue Nile,Africa,1600,,994,326400,1548.0,4.74,Nile,river,"Ethiopia, Sudan",2,Ethiopia,1,1.6097
+85,Okavango (Cubango),Okavango,Africa,1600,,994,530000,475.0,0.9,Okavango Delta,inland,"Namibia, Angola, Botswana",3,Namibia,1,1.6097
+85,Volta,Volta,Africa,1600,,994,407093,1210.0,2.97,Gulf of Guinea,sea_ocean,"Ghana, Burkina Faso, Togo, Côte d'Ivoire, Benin",5,Ghana,1,1.6097
+88,Beni,Beni,South America,1599,,994,283350,8900.0,31.41,Madeira,river,Bolivia,1,Bolivia,1,1.6087
+89,Shilka - Onon,Shilka,Asia,1592,,989,206000,440.0,2.14,Amur,river,"Russia (86%), Mongolia (14%)",2,Russia,2,1.6097
+90,Tobol,Tobol,Asia,1591,,989,426000,805.0,1.89,Irtysh,river,"Kazakhstan, Russia",2,Kazakhstan,1,1.6087
+91,Alazeya,Alazeya,Asia,1590,,988,64700,320.0,4.95,East Siberian Sea,sea_ocean,Russia,1,Russia,1,1.6093
+92,Kafue,Kafue,Africa,1576,,979,155000,320.0,2.06,Zambezi,river,"Zambia (99.6%), Democratic Republic of the Congo (0.4%)",2,Zambia,1,1.6098
+93,Yalong,Yalong,Asia,1571,,976,128444,1810.0,14.09,Yangtze,river,China,1,China,1,1.6096
+94,Magdalena,Magdalena,South America,1550,,963,263858,8058.0,30.54,Caribbean Sea,sea_ocean,Colombia,1,Colombia,1,1.6096
+95,Han,Han,Asia,1532,,952,174300,1632.0,9.36,Yangtze,river,China,1,China,1,1.6092
+96,Kura/Mt'k'vari,Kura/Mt'k'vari,Asia,1515,,941,188400,575.0,3.05,Caspian Sea,inland,"Turkey, Georgia, Azerbaijan",3,Turkey,1,1.61
+97,Oka,Oka,Europe,1500,,932,245000,1310.0,5.35,Volga,river,Russia,1,Russia,1,1.6094
+97,Upper Murray,Upper Murray,Australia,1500,,932,260000,,,Lower Murray,river,Australia,1,Australia,1,1.6094
+99,Yana - Sartang,Yana,Asia,1492,,927,238000,1110.0,4.66,Laptev Sea,sea_ocean,Russia,1,Russia,2,1.6095
+100,Pecos,Pecos,North America,1490,,926,115000,7.5,0.07,Rio Grande,river,United States,1,United States,1,1.6091
+101,Murrumbidgee River,Murrumbidgee River,Australia,1485,,923,84917,120.0,1.41,Murray River,river,Australia,1,Australia,1,1.6089
+102,Upper Yenisey – Little Yenisey (Kaa-Hem),Upper Yenisey,Asia,1480,,920,360000,,,Yenisey,river,"Russia, Mongolia",2,Russia,2,1.6087
+103,Godavari,Godavari,Asia,1465,,910,312812,3061.0,9.79,Bay of Bengal,sea_ocean,India,1,India,1,1.6099
+104,Sangha - Ngoko-Dja,Sangha,Africa,1459,,907,233740,,,Congo,river,"Cameroon (45%), Republic of Congo (31%), Central African Republic (25%)",3,Cameroon,2,1.6086
+105,Vaal,Vaal,Africa,1458,,906,196438,125.0,0.64,Orange,river,South Africa,1,South Africa,1,1.6093
+106,Satluj,Satluj,Asia,1450,,900,395000,2946.66,7.46,Chenab,river,"China, India, Pakistan",3,China,1,1.6111
+107,Ili (Yili),Ili,Asia,1439,,870,140000,480.0,3.43,Lake Balkhash,inland,"China, Kazakhstan",2,China,1,1.654
+108,Olyokma,Olyokma,Asia,1436,,892,210000,2110.0,10.05,Lena,river,Russia,1,Russia,1,1.6099
+109,Upper Columbia,Upper Columbia,North America,1430,,889,292316,3364.0,11.51,Columbia,river,"United States, Canada",2,United States,1,1.6085
+110,Upper Tocantins,Upper Tocantins,South America,1427,,887,310000,,,Tocantins,river,Brazil,1,Brazil,1,1.6088
+111,Belaya,Belaya,Europe,1420,,882,142000,858.0,6.04,Kama,river,Russia,1,Russia,1,1.61
+111,Cooper – Barcoo,Cooper,Australia,1420,,880,297950,36.0,0.12,Lake Eyre,inland,Australia,1,Australia,2,1.6136
+113,Dniester,Dniester,Europe,1411,1352.0,877,72100,310.0,4.3,Black Sea,sea_ocean,"Ukraine, Moldova",2,Ukraine,1,1.6089
+114,Taz,Taz,Asia,1401,,871,150000,1450.0,9.67,Taz Estuary,sea_ocean,Russia,1,Russia,1,1.6085
+115,Benue,Benue,Africa,1400,,870,319000,3477.0,10.9,Niger,river,"Cameroon, Nigeria",2,Cameroon,1,1.6092
+115,Chari,Chari,Africa,1400,,870,548747,1059.0,1.93,Lake Chad,inland,"Chad, Cameroon, Niger, Nigeria",4,Chad,1,1.6092
+115,Parnaíba,Parnaíba,South America,1400,,870,344112,,,Atlantic Ocean,sea_ocean,Brazil,1,Brazil,1,1.6092
+115,Warburton – Georgina,Warburton,Australia,1400,,870,408005,60.0,0.15,Lake Eyre,inland,Australia,1,Australia,2,1.6092
+119,Colorado (Texas),Colorado,North America,1387,,862,103000,73.9,0.72,Gulf of Mexico,sea_ocean,United States,1,United States,1,1.609
+120,Yamuna,Yamuna,Asia,1376,,855,366223,2950.0,8.06,Ganges,river,India,1,India,1,1.6094
+121,Apaporis,Apaporis,South America,1370,,851,57430,4092.0,71.25,Japurá,river,"Colombia (93%), Brazil (7%),",3,Colombia,1,1.6099
+121,Nen (Nonni),Nen,Asia,1370,,851,270000,,,Songhua,river,China,1,China,1,1.6099
+121,Vyatka,Vyatka,Europe,1370,,851,129000,890.0,6.9,Kama,river,Russia,1,Russia,1,1.6099
+124,Fraser,Fraser,North America,1368,,850,220000,3475.0,15.8,Pacific Ocean,sea_ocean,"Canada, United States",2,Canada,1,1.6094
+125,Grande,Grande,South America,1360,,845,143000,,,Paraná,river,Brazil,1,Brazil,1,1.6095
+126,Kızıl River,Kızıl River,Asia,1355,,734,115000,400.0,3.48,Black Sea,sea_ocean,Turkey,1,Turkey,1,1.846
+127,Madre de Dios,Madre de Dios,South America,1347,,837,125000,4915.0,39.32,Beni,river,"Peru, Bolivia",2,Peru,1,1.6093
+128,Liao - Xiliao -Laoha,Liao,Asia,1345,,836,232000,500.0,2.16,Bohai Sea,sea_ocean,China,1,China,2,1.6089
+129,Lachlan River,Lachlan River,Australia,1339,,832,84700,49.0,0.58,Murrumbidgee River,river,Australia,1,Australia,1,1.6094
+130,Narmada,Narmada,Asia,1333,,828,98796,1447.0,14.65,Arabian Sea,sea_ocean,India,1,India,1,1.6099
+131,Hai,Hai,Asia,1329,,826,318200,717.0,2.25,Bohai Sea,sea_ocean,China,1,China,1,1.609
+132,Branco - Uraricoera,Branco,South America,1326,,824,192393,6469.0,33.62,Rio Negro,river,"Brazil (96%), Guyana (7%), Venezuela (1%)",3,Brazil,2,1.6092
+133,Iguaçu,Iguaçu,South America,1320,,820,67537,1746.0,25.85,Paraná,river,"Brazil, Argentina",2,Brazil,1,1.6098
+134,Taseyeva - Chuna,Taseyeva,Asia,1319,,820,128000,740.0,5.78,Angara,river,Russia,1,Russia,2,1.6085
+135,Javari,Javari,South America,1309,,814,109680,5225.0,47.64,Amazon,river,"Brazil (78%), Peru (22%)",2,Brazil,1,1.6081
+136,Northern Dvina – Sukhona,Northern Dvina,Europe,1302,,809,350496,3416.0,9.75,White Sea,sea_ocean,Russia,1,Russia,2,1.6094
+137,Inírida,Inírida,South America,1300,,808,53816,3385.0,62.9,Guaviare,river,Colombia,1,Colombia,1,1.6089
+137,Iriri,Iriri,South America,1300,,808,141943,3028.0,21.33,Xingu,river,Brazil,1,Brazil,1,1.6089
+137,Neva - Vuoksi,Neva,Europe,1300,,808,282300,2628.0,9.31,Gulf of Finland,sea_ocean,"Russia, Finland, Belarus",3,Russia,2,1.6089
+140,Ruki,Ruki,Africa,1296,,805,173800,4450.0,25.6,Congo,river,Democratic Republic of the Congo,1,Democratic Republic of the Congo,1,1.6099
+141,Krishna,Krishna,Asia,1290,,800,258948,2213.0,8.55,Bay of Bengal,sea_ocean,India,1,India,1,1.6125
+142,Lomami,Lomami,Africa,1280,,795,110000,,,Congo,river,Democratic Republic of the Congo,1,Democratic Republic of the Congo,1,1.6101
+143,Ottawa,Ottawa,North America,1271,,790,146300,1950.0,13.33,Saint Lawrence,river,Canada,1,Canada,1,1.6089
+144,Rio Grande de Santiago - Lerma,Rio Grande de Santiago,North America,1270,,789,119543,320.0,2.68,Pacific Ocean,sea_ocean,Mexico,1,Mexico,2,1.6096
+145,Guaporé (Itenez),Guaporé,South America,1260,,780,341000,2430.0,7.13,Mamoré,river,"Brazil, Bolivia",2,Brazil,1,1.6154
+146,Red (Canada) - Assiniboine - Souris,Red,North America,1260,,780,287500,244.0,0.85,Lake Winnipeg,inland,"Canada (56%), US (44%)",2,Canada,3,1.6154
+147,Elbe – Vltava,Elbe,Europe,1252,,778,148268,711.0,4.8,North Sea,sea_ocean,"Germany, Czech Republic",2,Germany,2,1.6093
+148,Zeya,Zeya,Asia,1242,,772,233000,1810.0,7.77,Amur,river,Russia,1,Russia,1,1.6088
+149,Juruena,Juruena,South America,1240,,771,192628,4936.7,25.63,Tapajós,river,Brazil,1,Brazil,1,1.6083
+150,Upper Mississippi,Upper Mississippi,North America,1236,,768,450000,4800.0,10.67,Mississippi,river,United States,1,United States,1,1.6094
+151,Rhine,Rhine,Europe,1233,,768,185000,2330.0,12.59,North Sea,sea_ocean,"Germany (57.3%), Switzerland (15.1%), Netherlands (12.3%), France (12.2%), Luxembourg (1.4%), Austria (1.3%), Belgium (0.4%), Liechtenstein (0.1%), Italy (0.03%)",9,Germany,1,1.6055
+152,Athabasca,Athabasca,North America,1231,,765,95300,783.0,8.22,Mackenzie,river,Canada,1,Canada,1,1.6092
+153,Markha,Markha,Asia,1231,,765,99000,405.0,4.09,Vilyuy,river,Russia,1,Russia,1,1.6092
+154,Canadian,Canadian,North America,1223,,760,123220,182.2,1.48,Arkansas,river,United States,1,United States,1,1.6092
+155,North Saskatchewan,North Saskatchewan,North America,1220,,758,122800,238.0,1.94,Saskatchewan,river,Canada,1,Canada,1,1.6095
+156,Kansas - Republican,Kansas,North America,1218,,757,155690,205.0,1.32,Missouri,river,United States,1,United States,2,1.609
+157,Vistula – Narew - Bug,Vistula,Europe,1213,,754,194424,1080.0,5.55,Baltic Sea,sea_ocean,"Poland, Belarus, Ukraine, Slovakia",4,Poland,3,1.6088
+158,Awash,Awash,Africa,1200,,746,69197,152.0,2.2,Lake Abbe,inland,"Ethiopia, Djibouti",2,Ethiopia,1,1.6086
+158,Shire,Shire,Africa,1200,,746,160000,486.0,3.04,Zambezi,river,"Mozambique, Malawi",2,Mozambique,1,1.6086
+158,Ogooué (or Ogowe),Ogooué,Africa,1200,,746,223856,5890.0,26.31,Atlantic Ocean,sea_ocean,"Gabon, Republic of the Congo",2,Gabon,1,1.6086
+161,Fimi - Lukenie,Fimi,Africa,1194,,742,133432,,,Kasai,river,Democratic Republic of the Congo,1,Democratic Republic of the Congo,2,1.6092
+162,Mobile,Mobile,North America,1192,,741,115000,1900.0,16.52,Gulf of Mexico,sea_ocean,United States,1,United States,1,1.6086
+163,Lukuga,Lukuga,Africa,1184,,736,244500,,,Lualaba,river,"Tanzania (62%), Democratic Republic of the Congo (26%), Zambia (6%), Burundi (5%), Rwanda (2%)",5,Tanzania,1,1.6087
+164,Min - Dadu,Min,Asia,1182,,734,133000,2850.0,21.43,Yangtze,river,China,1,China,2,1.6104
+165,Markha,Markha,Asia,1181,,734,99000,405.0,4.09,Vilyuy,river,Russia,1,Russia,1,1.609
+166,Aripuanã,Aripuanã,South America,1175,,730,147224,4064.0,27.6,Madeira,river,Brazil,1,Brazil,1,1.6096
+167,Milk,Milk,North America,1173,,729,62000,17.5,0.28,Missouri,river,"United States, Canada",2,United States,1,1.6091
+168,Mun - Chi,Mun,Asia,1162,,722,119180,725.0,6.08,Mekong River,river,Thailand,1,Thailand,2,1.6094
+168,White,White,North America,1162,,722,71910,834.8,11.61,Mississippi,river,United States,1,United States,1,1.6094
+170,Chindwin,Chindwin,Asia,1158,,720,114685,4740.0,41.33,Ayeyarwady,river,Myanmar,1,Myanmar,1,1.6083
+171,Sankuru,Sankuru,Africa,1150,,715,150000,,,Kasai,river,Democratic Republic of the Congo,1,Democratic Republic of the Congo,1,1.6084
+171,Wu,Wu,Asia,1150,,715,80300,1108.0,13.8,Yangtze,river,China,1,China,1,1.6084
+173,Red (Asia),Red,Asia,1149,,714,143700,4300.0,29.92,Gulf of Tonkin,sea_ocean,"China, Vietnam",2,China,1,1.6092
+174,James (Dakotas),James,North America,1143,,710,54240,18.3,0.34,Missouri,river,United States,1,United States,1,1.6099
+175,Kapuas,Kapuas,Asia,1143,,710,98749,6012.0,60.88,South China Sea,sea_ocean,Indonesia,1,Indonesia,1,1.6099
+176,Paraíba do Sul,Paraíba do Sul,South America,1137,,696,56000,,,Atlantic Ocean,sea_ocean,Brazil,1,Brazil,1,1.6336
+177,Yobe - Hadejia,Yobe,Africa,1135,,705,183009,,,Lake Chad,inland,"Nigeria (68%), Niger (32%)",2,Nigeria,2,1.6099
+178,Desna,Desna,Europe,1130,,702,88900,360.0,4.05,Dnieper,river,"Russia, Belarus, Ukraine",3,Russia,1,1.6097
+178,Helmand,Helmand,Asia,1130,,702,150000,,,Hamun-i-Helmand,river,"Afghanistan, Iran",2,Afghanistan,1,1.6097
+178,Tietê,Tietê,South America,1130,,702,72168,937.0,12.98,Paraná,river,Brazil,1,Brazil,1,1.6097
+178,Vychegda,Vychegda,Europe,1130,,702,121000,1160.0,9.59,Northern Dvina,river,Russia,1,Russia,1,1.6097
+182,Sepik,Sepik,Asia,1126,,700,77700,5000.0,64.35,Pacific Ocean,sea_ocean,"Papua New Guinea, Indonesia",2,Papua New Guinea,1,1.6086
+182,Sobat - Pibor,Sobat,Africa,1126,,700,225000,412.0,1.83,White Nile,river,"South Sudan (60%), Ethiopia (29%), Kenya (10%), Uganda (2%)",4,South Sudan,2,1.6086
+184,Orkhon,Orkhon,Asia,1124,,698,132835,66.0,0.5,Selenga,river,Mongolia,1,Mongolia,1,1.6103
+185,Cimarron,Cimarron,North America,1123,,698,49100,32.9,0.67,Arkansas,river,United States,1,United States,1,1.6089
+186,Anadyr,Anadyr,Asia,1120,,696,191000,2020.0,10.58,Gulf of Anadyr,sea_ocean,Russia,1,Russia,1,1.6092
+187,Jialing River,Jialing River,Asia,1119,,695,160000,,,Yangtze,river,China,1,China,1,1.6101
+188,Liard,Liard,North America,1115,,693,277100,2434.0,8.78,Mackenzie,river,Canada,1,Canada,1,1.6089
+189,Omolon,Omolon,Asia,1114,,692,113000,,,Kolyma,river,Russia,1,Russia,1,1.6098
+190,Mamberamo River,Mamberamo River,Asia,1112,,691,78992,5923.0,74.98,Pacific Ocean,sea_ocean,Indonesia,1,Indonesia,1,1.6093
+191,Cumberland,Cumberland,North America,1105,,687,46830,862.0,18.41,Mississippi,river,United States,1,United States,1,1.6084
+192,Omo,Omo,Africa,1104,,686,86657,915.5,10.56,Lake Turkana,inland,Ethiopia,1,Ethiopia,1,1.6093
+193,Bani,Bani,Africa,1100,,684,146570,,,Niger,river,"Mali (80%), Ivory Coast (15%), Burkina Faso (5%), Guinea (0.1%)",4,Mali,1,1.6082
+193,Huallaga,Huallaga,South America,1100,,684,90000,3800.0,42.22,Marañón,river,Peru,1,Peru,1,1.6082
+193,Kwango,Kwango,Africa,1100,,684,263500,2700.0,10.25,Kasai,river,"Angola, Democratic Republic of the Congo",2,Angola,1,1.6082
+193,Draa,Draa,Africa,1100,,684,95000,,,Atlantic Ocean,sea_ocean,Morocco,1,Morocco,1,1.6082
+197,Gambia,Gambia,Africa,1094,,680,78000,,,Atlantic Ocean,sea_ocean,"The Gambia, Senegal, Guinea",3,The Gambia,1,1.6088
+198,Tyung,Tyung,Asia,1092,,679,49800,,,Vilyuy,river,Russia,1,Russia,1,1.6082
+199,Barito River,Barito River,Asia,1090,,680,81675,5497.0,67.3,Java Sea,sea_ocean,Indonesia,1,Indonesia,1,1.6029
+200,Maya,Maya,Asia,1087,,675,171000,1180.0,6.9,Aldan,river,Russia,1,Russia,1,1.6104
+201,Yellowstone,Yellowstone,North America,1080,,671,114260,390.0,3.41,Missouri,river,United States,1,United States,1,1.6095
+201,Ghaghara,Ghaghara,Asia,1080,,671,127950,2990.0,23.37,Ganges,river,"India, Nepal, China",3,India,1,1.6095
+203,Huai River,Huai River,Asia,1078,,670,270000,1110.0,4.11,Yangtze,river,China,1,China,1,1.609
+204,Aras,Aras,Asia,1072,,665,102000,285.0,2.79,Kura,river,"Turkey, Armenia, Azerbaijan, Iran",4,Turkey,1,1.612
+205,Chu,Chu,Asia,1067,,663,62500,,,none,river,"Kyrgyzstan, Kazakhstan",2,Kyrgyzstan,1,1.6094
+205,Sanaga-Djérem,Sanaga-Djérem,Africa,1067,,663,140000,2072.0,14.8,Bight of Biafra,river,"Cameroon, Nigeria, Central African Republic",3,Cameroon,1,1.6094
+207,Seversky Donets,Seversky Donets,Europe,1053,1078.0,654,98900,159.0,1.61,Don,river,"Russia, Ukraine",2,Russia,1,1.6101
+208,Bermejo,Bermejo,South America,1050,,652,125000,,,Paraguay,river,"Argentina, Bolivia",2,Argentina,1,1.6104
+208,Cunene,Cunene,Africa,1050,,652,108943,,,Atlantic Ocean,sea_ocean,"Angola (85%), Namibia (15%)",2,Angola,1,1.6104
+208,Fly,Fly,Asia,1050,,652,75800,6500.0,85.75,Gulf of Papua,sea_ocean,"Papua New Guinea, Indonesia",2,Papua New Guinea,1,1.6104
+208,Kuskokwim,Kuskokwim,North America,1050,,652,120000,1900.0,15.83,Bering Sea,sea_ocean,United States,1,United States,1,1.6104
+212,Tennessee,Tennessee,North America,1049,,652,105870,1998.0,18.87,Ohio,river,United States,1,United States,1,1.6089
+213,Oder – Warta,Oder,Europe,1045,,649,118861,550.0,4.63,Baltic Sea,sea_ocean,"Poland, Germany, Czech Republic",3,Poland,2,1.6102
+214,Apure,Apure,South America,1038,,645,167000,2300.0,13.77,Orinoco,river,"Venezuela (99.8%), Colombia (0.2%)",2,Venezuela,1,1.6093
+215,Logone,Logone,Africa,1033,,642,78000,492.0,6.31,Chari,river,"Chad (53%), Cameroon (34%), Central African Republic (14%)",3,Chad,1,1.609
+216,Aruwimi,Aruwimi,Africa,1030,,640,116100,2200.0,18.95,Congo,river,Democratic Republic of the Congo,1,Democratic Republic of the Congo,1,1.6094
+217,Chambal,Chambal,Asia,1024,,636,143219,456.0,3.18,Yamuna,river,India,1,India,1,1.6101
+217,Pur,Pur,Asia,1024,,636,112000,,,Taz Estuary,sea_ocean,Russia,1,Russia,1,1.6101
+219,Daugava,Daugava,Europe,1020,,634,87900,678.0,7.71,Gulf of Riga,sea_ocean,"Latvia, Belarus, Russia",3,Latvia,1,1.6088
+220,Gila,Gila,North America,1015,,631,151000,7.0,0.05,Colorado (western U.S.),river,United States,1,United States,1,1.6086
+221,Essequibo,Essequibo,South America,1014,,630,156828,5136.0,32.75,Atlantic Ocean,sea_ocean,"Guyana, Venezuela",2,Guyana,1,1.6095
+222,Loire,Loire,Europe,1012,,629,115271,840.0,7.29,Atlantic Ocean,sea_ocean,France,1,France,1,1.6089
+223,Khopyor,Khopyor,Europe,1010,,628,61100,150.0,2.45,Don,river,Russia,1,Russia,1,1.6083
+224,Tagus (Tajo/Tejo),Tagus,Europe,1006,,625,80100,444.0,5.54,Atlantic Ocean,sea_ocean,"Spain, Portugal",2,Spain,1,1.6096
+225,Flinders,Flinders,Australia,1004,,624,109000,122.0,1.12,Gulf of Carpentaria,sea_ocean,Australia,1,Australia,1,1.609
+226,Koksoak,Koksoak,North America,1000,,621,136262,2800.0,20.55,Ungava Bay,sea_ocean,Canada,1,Canada,1,1.6103
+226,Usumacinta,Usumacinta,North America,1000,,621,134400,,,Gulf of Mexico,sea_ocean,"Mexico, Guatemala",2,Mexico,1,1.6103
